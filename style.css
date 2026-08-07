@@ -1,0 +1,155 @@
+/*
+ * Módulo V   : Fundamentos de JavaScript
+ * Pratica 09 : Calculadora Media de Notas
+ * Ficheiro   : style.css
+ * Descrição  : Folha de Estilos.
+ * Autor      : Master D.
+ * Data:      : 2025
+*/
+
+:root {
+    --bg: #0f0f12;
+    --panel: #15151b;
+    --text: #eaeaf2;
+    --muted: #a5a7b3;
+    --primary: #4f7cff;
+    --success: #2ecc71;
+    --danger: #ff5a5f;
+    --border: #262732;
+}
+
+* {
+    box-sizing: border-box
+}
+
+html,
+body {
+    height: 100%
+}
+
+body 
+{
+    margin: 0;
+    font: 16px/1.5 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu;
+    color: var(--text);
+    background: linear-gradient(180deg, #0c0c10, #13131a);
+}
+
+.container {
+    max-width: 760px;
+    margin-inline: auto;
+    padding: 32px 16px;
+}
+
+h1 {
+    margin: 0 0 16px;
+    letter-spacing: .5px
+}
+
+h2 {
+    margin: 0 0 12px
+}
+
+.panel {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px 16px 18px;
+    margin: 14px 0;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+}
+
+.row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-top: 6px
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: #0f1016;
+    color: var(--text);
+    outline: none;
+}
+
+input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(79, 124, 255, .15)
+}
+
+.btn {
+    border: 0;
+    padding: 12px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    color: #fff;
+    background: #2b2d3a;
+    transition: .2s transform, .2s opacity;
+}
+
+.btn:hover {
+    transform: translateY(-1px)
+}
+
+.btn.primary {
+    background: var(--primary)
+}
+
+.btn.success {
+    background: var(--success)
+}
+
+.btn.danger {
+    background: var(--danger)
+}
+
+.muted {
+    color: var(--muted)
+}
+
+.erro {
+    color: var(--danger);
+    min-height: 1.25rem;
+    margin: .25rem 0 0
+}
+
+.lista {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0
+}
+
+.lista li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 12px;
+    margin: 6px 0;
+    background: #0f1016;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+.lista .tag {
+    opacity: .85
+}
+
+.lista button {
+    background: transparent;
+    color: #fff;
+    border: 1px solid var(--border);
+    padding: 6px 10px;
+    border-radius: 8px
+}
+
+.resultado {
+    margin-top: 12px;
+    padding: 10px 12px;
+    background: #10121a;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
